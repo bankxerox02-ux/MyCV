@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="เกริกเกียรติ บุญไทย - ผู้จัดการ & ฟรีแลนซ์ด้านวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์"/>
+  <title>เกริกเกียรติ บุญไทย | Portfolio CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>KB</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">เกี่ยวกับ</a></li>
+      <li><a href="#skills">ทักษะ</a></li>
+      <li><a href="#education">การศึกษา</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle" aria-label="toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>พร้อมรับงานใหม่</span>
+      </div>
+
+      <div class="avatar-wrapper">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">
+          <div class="avatar-initials">กก</div>
+        </div>
+        <div class="avatar-badge-icon">💼</div>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="name-th">เกริกเกียรติ บุญไทย</span>
+        <span class="name-en">Kroekkiat Boonthai</span>
+      </h1>
+
+      <div class="hero-tags">
+        <span class="tag tag-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          ผู้จัดการ
+        </span>
+        <span class="tag tag-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          ฟรีแลนซ์
+        </span>
+        <span class="tag tag-tertiary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          AI Engineer
+        </span>
+      </div>
+
+      <p class="hero-desc">
+        มุ่งมั่นพัฒนาทักษะด้านวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์<br/>
+        พร้อมนำความรู้มาสร้างโซลูชันที่สร้างคุณค่าให้แก่องค์กรและสังคม
+      </p>
+
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          ติดต่อฉัน
+        </a>
+        <a href="#about" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          ดูโปรไฟล์
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-icon"></div>
+      <span>เลื่อนลงเพื่อดูข้อมูลเพิ่มเติม</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">01 — เกี่ยวกับฉัน</span>
+        <h2 class="section-title">ผู้จัดการมืออาชีพ<br/><em>ที่รักการเรียนรู้</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>สวัสดีครับ ผมชื่อ <strong>เกริกเกียรติ บุญไทย</strong> ผู้จัดการและฟรีแลนซ์ที่มีความหลงใหลในเทคโนโลยี ปัจจุบันกำลังศึกษาในระดับปริญญาโท สาขาวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์</p>
+          <p>ผมเชื่อว่าการเรียนรู้ตลอดชีวิตและการนำเทคโนโลยี AI มาประยุกต์ใช้ในงานจริงเป็นกุญแจสำคัญสู่ความสำเร็จในยุคดิจิทัล</p>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">ปีประสบการณ์</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">20+</div>
+              <div class="stat-label">โปรเจกต์สำเร็จ</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">ลูกค้าพึงพอใจ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info-cards">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <div class="info-label">ชื่อ</div>
+              <div class="info-value">เกริกเกียรติ บุญไทย</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+            </div>
+            <div>
+              <div class="info-label">ตำแหน่ง</div>
+              <div class="info-value">ผู้จัดการ (Manager)</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div>
+              <div class="info-label">อาชีพ</div>
+              <div class="info-value">ฟรีแลนซ์ (Freelance)</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <div class="info-label">สถานะ</div>
+              <div class="info-value">กำลังศึกษา ป.โท</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">02 — ทักษะ</span>
+        <h2 class="section-title">ความเชี่ยวชาญ<br/><em>และทักษะหลัก</em></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-icon">🤖</div>
+          <h3>AI & Machine Learning</h3>
+          <div class="skill-items">
+            <div class="skill-chip">Python</div>
+            <div class="skill-chip">TensorFlow</div>
+            <div class="skill-chip">PyTorch</div>
+            <div class="skill-chip">Computer Vision</div>
+            <div class="skill-chip">NLP</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon">💻</div>
+          <h3>การจัดการ & Leadership</h3>
+          <div class="skill-items">
+            <div class="skill-chip">Project Management</div>
+            <div class="skill-chip">Team Leadership</div>
+            <div class="skill-chip">Agile / Scrum</div>
+            <div class="skill-chip">Strategic Planning</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon">🌐</div>
+          <h3>Software Development</h3>
+          <div class="skill-items">
+            <div class="skill-chip">HTML5 / CSS3</div>
+            <div class="skill-chip">JavaScript</div>
+            <div class="skill-chip">Node.js</div>
+            <div class="skill-chip">Database Design</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Bars -->
+      <div class="skill-bars-wrapper">
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Artificial Intelligence</span>
+            <span>85%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Project Management</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Software Development</span>
+            <span>78%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="78"></div>
+          </div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header">
+            <span>Data Analysis</span>
+            <span>82%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="82"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">03 — การศึกษา</span>
+        <h2 class="section-title">ประวัติการศึกษา<br/><em>และความรู้</em></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item active">
+          <div class="timeline-dot">
+            <div class="dot-pulse"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-badge">🎓 กำลังศึกษา</div>
+            <div class="timeline-period">ปัจจุบัน</div>
+            <h3 class="timeline-degree">ปริญญาโท (M.Eng.)</h3>
+            <h4 class="timeline-major">วิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์</h4>
+            <p class="timeline-institution">Computer Engineering & Artificial Intelligence</p>
+            <div class="timeline-tags">
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>Computer Vision</span>
+              <span>NLP</span>
+            </div>
+            <div class="timeline-progress">
+              <span>ความคืบหน้าการศึกษา</span>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%"></div>
+              </div>
+              <span>60%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge completed">🏆 สำเร็จการศึกษา</div>
+            <div class="timeline-period">ก่อนหน้า</div>
+            <h3 class="timeline-degree">ปริญญาตรี (B.Eng./B.Sc.)</h3>
+            <h4 class="timeline-major">สาขาวิศวกรรมคอมพิวเตอร์ / เทคโนโลยีสารสนเทศ</h4>
+            <p class="timeline-institution">Computer Engineering / Information Technology</p>
+            <div class="timeline-tags">
+              <span>Programming</span>
+              <span>Networking</span>
+              <span>Database</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">04 — ติดต่อ</span>
+        <h2 class="section-title">พูดคุยและ<br/><em>ร่วมงานกัน</em></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-desc">หากคุณสนใจในการร่วมงานหรือมีโปรเจกต์ที่น่าสนใจ ยินดีสนทนาและรับงานทุกประเภทที่เกี่ยวข้องกับ AI, การจัดการโปรเจกต์ และการพัฒนาซอฟต์แวร์</p>
+          <div class="contact-items">
+            <a href="mailto:kroekkiat@example.com" class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">อีเมล</div>
+                <div class="contact-item-value">kroekkiat@example.com</div>
+              </div>
+            </a>
+            <a href="tel:+66900000000" class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">โทรศัพท์</div>
+                <div class="contact-item-value">+66 90 000 0000</div>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">ที่อยู่</div>
+                <div class="contact-item-value">ประเทศไทย</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">ชื่อ-นามสกุล</label>
+            <input type="text" id="name" placeholder="กรุณากรอกชื่อของคุณ" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">อีเมล</label>
+            <input type="email" id="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="message">ข้อความ</label>
+            <textarea id="message" rows="4" placeholder="บอกเล่าสิ่งที่คุณต้องการ..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            ส่งข้อความ
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-dot"></span>
+        <span>เกริกเกียรติ บุญไทย</span>
+      </div>
+      <p class="footer-copy">© 2026 เกริกเกียรติ บุญไทย — All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
